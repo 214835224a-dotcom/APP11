@@ -1,0 +1,772 @@
+[
+  {
+    "en": "accurate",
+    "ipa": "/ˈæk.jɚ.ət/",
+    "cn": "准确的",
+    "eg_en": "Please consider how to use the word 'accurate' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "adapt",
+    "ipa": "/əˈdæpt/",
+    "cn": "适应；改编",
+    "eg_en": "Please consider how to use the word 'adapt' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "adjust",
+    "ipa": "/əˈdʒʌst/",
+    "cn": "调整",
+    "eg_en": "Please consider how to use the word 'adjust' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "advocate",
+    "ipa": "/ˈæd.və.keɪt/",
+    "cn": "提倡；拥护者",
+    "eg_en": "Please consider how to use the word 'advocate' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "allocate",
+    "ipa": "/ˈæl.ə.keɪt/",
+    "cn": "分配",
+    "eg_en": "Please consider how to use the word 'allocate' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "alter",
+    "ipa": "/ˈɔːl.tɚ/",
+    "cn": "改变",
+    "eg_en": "Please consider how to use the word 'alter' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "analyze",
+    "ipa": "/ˈæn.ə.laɪz/",
+    "cn": "分析",
+    "eg_en": "Please consider how to use the word 'analyze' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "anticipate",
+    "ipa": "/ænˈtɪs.ə.peɪt/",
+    "cn": "预期",
+    "eg_en": "Please consider how to use the word 'anticipate' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "apparent",
+    "ipa": "/əˈper.ənt/",
+    "cn": "明显的",
+    "eg_en": "Please consider how to use the word 'apparent' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "appropriate",
+    "ipa": "/əˈproʊ.pri.ət/",
+    "cn": "合适的",
+    "eg_en": "Please consider how to use the word 'appropriate' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "assess",
+    "ipa": "/əˈses/",
+    "cn": "评估",
+    "eg_en": "Please consider how to use the word 'assess' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "assign",
+    "ipa": "/əˈsaɪn/",
+    "cn": "分配；指派",
+    "eg_en": "Please consider how to use the word 'assign' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "assume",
+    "ipa": "/əˈsuːm/",
+    "cn": "假设；承担",
+    "eg_en": "Please consider how to use the word 'assume' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "aware",
+    "ipa": "/əˈwer/",
+    "cn": "意识到的",
+    "eg_en": "Please consider how to use the word 'aware' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "benefit",
+    "ipa": "/ˈbɛn.ɪ.fɪt/",
+    "cn": "益处；使受益",
+    "eg_en": "Please consider how to use the word 'benefit' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "capacity",
+    "ipa": "/kəˈpæs.ə.t̬i/",
+    "cn": "容量；能力",
+    "eg_en": "Please consider how to use the word 'capacity' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "category",
+    "ipa": "/ˈkæt̬.ə.ɡɔːr.i/",
+    "cn": "类别",
+    "eg_en": "Please consider how to use the word 'category' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "challenge",
+    "ipa": "/ˈtʃæl.əndʒ/",
+    "cn": "挑战",
+    "eg_en": "Please consider how to use the word 'challenge' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "clarify",
+    "ipa": "/ˈklær.ə.faɪ/",
+    "cn": "澄清",
+    "eg_en": "Please consider how to use the word 'clarify' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "commit",
+    "ipa": "/kəˈmɪt/",
+    "cn": "承诺；投入",
+    "eg_en": "Please consider how to use the word 'commit' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "community",
+    "ipa": "/kəˈmjuː.nə.t̬i/",
+    "cn": "社区；群体",
+    "eg_en": "Please consider how to use the word 'community' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "complex",
+    "ipa": "/kəmˈpleks/",
+    "cn": "复杂的；综合体",
+    "eg_en": "Please consider how to use the word 'complex' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "component",
+    "ipa": "/kəmˈpoʊ.nənt/",
+    "cn": "组件；成分",
+    "eg_en": "Please consider how to use the word 'component' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "concentrate",
+    "ipa": "/ˈkɑːn.sən.treɪt/",
+    "cn": "专注；浓缩",
+    "eg_en": "Please consider how to use the word 'concentrate' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "conclude",
+    "ipa": "/kənˈkluːd/",
+    "cn": "得出结论；结束",
+    "eg_en": "Please consider how to use the word 'conclude' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "conduct",
+    "ipa": "/kənˈdʌkt/",
+    "cn": "实施；举止",
+    "eg_en": "Please consider how to use the word 'conduct' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "consequence",
+    "ipa": "/ˈkɑːn.sə.kwens/",
+    "cn": "结果；后果",
+    "eg_en": "Please consider how to use the word 'consequence' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "consider",
+    "ipa": "/kənˈsɪd.ɚ/",
+    "cn": "考虑",
+    "eg_en": "Please consider how to use the word 'consider' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "consist",
+    "ipa": "/kənˈsɪst/",
+    "cn": "由…组成",
+    "eg_en": "Please consider how to use the word 'consist' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "construct",
+    "ipa": "/kənˈstrʌkt/",
+    "cn": "建造；构思",
+    "eg_en": "Please consider how to use the word 'construct' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "consume",
+    "ipa": "/kənˈsuːm/",
+    "cn": "消耗；消费",
+    "eg_en": "Please consider how to use the word 'consume' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "contribute",
+    "ipa": "/kənˈtrɪb.juːt/",
+    "cn": "贡献",
+    "eg_en": "Please consider how to use the word 'contribute' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "contrast",
+    "ipa": "/ˈkɑːn.træst/",
+    "cn": "对比",
+    "eg_en": "Please consider how to use the word 'contrast' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "criteria",
+    "ipa": "/kraɪˈtɪr.i.ə/",
+    "cn": "标准（复数）",
+    "eg_en": "Please consider how to use the word 'criteria' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "data",
+    "ipa": "/ˈdeɪ.t̬ə/",
+    "cn": "数据",
+    "eg_en": "Please consider how to use the word 'data' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "decline",
+    "ipa": "/dɪˈklaɪn/",
+    "cn": "下降；谢绝",
+    "eg_en": "Please consider how to use the word 'decline' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "deduce",
+    "ipa": "/dɪˈduːs/",
+    "cn": "推断",
+    "eg_en": "Please consider how to use the word 'deduce' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "define",
+    "ipa": "/dɪˈfaɪn/",
+    "cn": "定义",
+    "eg_en": "Please consider how to use the word 'define' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "demonstrate",
+    "ipa": "/ˈdem.ən.streɪt/",
+    "cn": "演示；证明",
+    "eg_en": "Please consider how to use the word 'demonstrate' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "derive",
+    "ipa": "/dɪˈraɪv/",
+    "cn": "源自；获得",
+    "eg_en": "Please consider how to use the word 'derive' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "design",
+    "ipa": "/dɪˈzaɪn/",
+    "cn": "设计",
+    "eg_en": "Please consider how to use the word 'design' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "despite",
+    "ipa": "/dɪˈspaɪt/",
+    "cn": "尽管",
+    "eg_en": "Please consider how to use the word 'despite' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "device",
+    "ipa": "/dɪˈvaɪs/",
+    "cn": "设备",
+    "eg_en": "Please consider how to use the word 'device' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "dimension",
+    "ipa": "/dɪˈmen.ʃən/",
+    "cn": "维度；尺寸",
+    "eg_en": "Please consider how to use the word 'dimension' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "diminish",
+    "ipa": "/dɪˈmɪn.ɪʃ/",
+    "cn": "减少；削弱",
+    "eg_en": "Please consider how to use the word 'diminish' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "discrete",
+    "ipa": "/dɪˈskriːt/",
+    "cn": "离散的；分离的",
+    "eg_en": "Please consider how to use the word 'discrete' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "distinct",
+    "ipa": "/dɪˈstɪŋkt/",
+    "cn": "不同的；清晰的",
+    "eg_en": "Please consider how to use the word 'distinct' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "distribute",
+    "ipa": "/dɪˈstrɪb.juːt/",
+    "cn": "分发；分布",
+    "eg_en": "Please consider how to use the word 'distribute' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "economy",
+    "ipa": "/ɪˈkɑː.nə.mi/",
+    "cn": "经济；节约",
+    "eg_en": "Please consider how to use the word 'economy' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "emphasis",
+    "ipa": "/ˈem.fə.sɪs/",
+    "cn": "强调",
+    "eg_en": "Please consider how to use the word 'emphasis' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "emerge",
+    "ipa": "/ɪˈmɝːdʒ/",
+    "cn": "出现；显现",
+    "eg_en": "Please consider how to use the word 'emerge' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "enable",
+    "ipa": "/ɪˈneɪ.bəl/",
+    "cn": "使能够",
+    "eg_en": "Please consider how to use the word 'enable' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "encounter",
+    "ipa": "/ɪnˈkaʊn.tɚ/",
+    "cn": "遭遇；邂逅",
+    "eg_en": "Please consider how to use the word 'encounter' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "ensure",
+    "ipa": "/ɪnˈʃʊr/",
+    "cn": "确保",
+    "eg_en": "Please consider how to use the word 'ensure' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "environment",
+    "ipa": "/ɪnˈvaɪ.rən.mənt/",
+    "cn": "环境",
+    "eg_en": "Please consider how to use the word 'environment' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "establish",
+    "ipa": "/ɪˈstæb.lɪʃ/",
+    "cn": "建立",
+    "eg_en": "Please consider how to use the word 'establish' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "estimate",
+    "ipa": "/ˈes.tə.meɪt/",
+    "cn": "估计",
+    "eg_en": "Please consider how to use the word 'estimate' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "evaluate",
+    "ipa": "/ɪˈvæl.ju.eɪt/",
+    "cn": "评估",
+    "eg_en": "Please consider how to use the word 'evaluate' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "evidence",
+    "ipa": "/ˈev.ɪ.dəns/",
+    "cn": "证据",
+    "eg_en": "Please consider how to use the word 'evidence' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "evolve",
+    "ipa": "/ɪˈvɑːlv/",
+    "cn": "进化；演变",
+    "eg_en": "Please consider how to use the word 'evolve' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "expand",
+    "ipa": "/ɪkˈspænd/",
+    "cn": "扩大",
+    "eg_en": "Please consider how to use the word 'expand' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "expose",
+    "ipa": "/ɪkˈspoʊz/",
+    "cn": "暴露；揭露",
+    "eg_en": "Please consider how to use the word 'expose' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "factor",
+    "ipa": "/ˈfæk.tɚ/",
+    "cn": "因素",
+    "eg_en": "Please consider how to use the word 'factor' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "feature",
+    "ipa": "/ˈfiː.tʃɚ/",
+    "cn": "特征；以…为特色",
+    "eg_en": "Please consider how to use the word 'feature' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "final",
+    "ipa": "/ˈfaɪ.nəl/",
+    "cn": "最终的",
+    "eg_en": "Please consider how to use the word 'final' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "focus",
+    "ipa": "/ˈfoʊ.kəs/",
+    "cn": "专注；焦点",
+    "eg_en": "Please consider how to use the word 'focus' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "function",
+    "ipa": "/ˈfʌŋk.ʃən/",
+    "cn": "功能；运作",
+    "eg_en": "Please consider how to use the word 'function' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "fundamental",
+    "ipa": "/ˌfʌn.dəˈmen.t̬əl/",
+    "cn": "基本的；根本的",
+    "eg_en": "Please consider how to use the word 'fundamental' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "generate",
+    "ipa": "/ˈdʒen.ə.reɪt/",
+    "cn": "产生；生成",
+    "eg_en": "Please consider how to use the word 'generate' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "identify",
+    "ipa": "/aɪˈden.t̬ə.faɪ/",
+    "cn": "识别；确认",
+    "eg_en": "Please consider how to use the word 'identify' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "illustrate",
+    "ipa": "/ˈɪl.ə.streɪt/",
+    "cn": "阐明；插图",
+    "eg_en": "Please consider how to use the word 'illustrate' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "impact",
+    "ipa": "/ˈɪm.pækt/",
+    "cn": "影响",
+    "eg_en": "Please consider how to use the word 'impact' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "implement",
+    "ipa": "/ˈɪm.plə.ment/",
+    "cn": "实施；工具",
+    "eg_en": "Please consider how to use the word 'implement' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "imply",
+    "ipa": "/ɪmˈplaɪ/",
+    "cn": "暗示",
+    "eg_en": "Please consider how to use the word 'imply' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "income",
+    "ipa": "/ˈɪn.kʌm/",
+    "cn": "收入",
+    "eg_en": "Please consider how to use the word 'income' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "indicate",
+    "ipa": "/ˈɪn.dɪ.keɪt/",
+    "cn": "表明；指示",
+    "eg_en": "Please consider how to use the word 'indicate' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "individual",
+    "ipa": "/ˌɪn.dəˈvɪdʒ.u.əl/",
+    "cn": "个体；个人的",
+    "eg_en": "Please consider how to use the word 'individual' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "industry",
+    "ipa": "/ˈɪn.də.stri/",
+    "cn": "工业；行业",
+    "eg_en": "Please consider how to use the word 'industry' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "inevitable",
+    "ipa": "/ɪnˈev.ə.t̬ə.bəl/",
+    "cn": "不可避免的",
+    "eg_en": "Please consider how to use the word 'inevitable' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "influence",
+    "ipa": "/ˈɪn.flu.əns/",
+    "cn": "影响",
+    "eg_en": "Please consider how to use the word 'influence' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "initial",
+    "ipa": "/ɪˈnɪʃ.əl/",
+    "cn": "最初的",
+    "eg_en": "Please consider how to use the word 'initial' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "innovate",
+    "ipa": "/ˈɪn.ə.veɪt/",
+    "cn": "创新",
+    "eg_en": "Please consider how to use the word 'innovate' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "insight",
+    "ipa": "/ˈɪn.saɪt/",
+    "cn": "洞察力",
+    "eg_en": "Please consider how to use the word 'insight' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "institute",
+    "ipa": "/ˈɪn.stə.tuːt/",
+    "cn": "机构；制定",
+    "eg_en": "Please consider how to use the word 'institute' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "integrate",
+    "ipa": "/ˈɪn.t̬ə.ɡreɪt/",
+    "cn": "整合；融入",
+    "eg_en": "Please consider how to use the word 'integrate' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "interpret",
+    "ipa": "/ɪnˈtɝː.prɪt/",
+    "cn": "解释；口译",
+    "eg_en": "Please consider how to use the word 'interpret' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "invest",
+    "ipa": "/ɪnˈvest/",
+    "cn": "投资",
+    "eg_en": "Please consider how to use the word 'invest' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "involve",
+    "ipa": "/ɪnˈvɑːlv/",
+    "cn": "涉及；使参与",
+    "eg_en": "Please consider how to use the word 'involve' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "issue",
+    "ipa": "/ˈɪʃ.uː/",
+    "cn": "问题；发布",
+    "eg_en": "Please consider how to use the word 'issue' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "labor",
+    "ipa": "/ˈleɪ.bɚ/",
+    "cn": "劳动；劳工",
+    "eg_en": "Please consider how to use the word 'labor' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "maintain",
+    "ipa": "/meɪnˈteɪn/",
+    "cn": "维持；主张",
+    "eg_en": "Please consider how to use the word 'maintain' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "method",
+    "ipa": "/ˈmeθ.əd/",
+    "cn": "方法",
+    "eg_en": "Please consider how to use the word 'method' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "notion",
+    "ipa": "/ˈnoʊ.ʃən/",
+    "cn": "概念；看法",
+    "eg_en": "Please consider how to use the word 'notion' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "objective",
+    "ipa": "/əbˈdʒek.tɪv/",
+    "cn": "目标；客观的",
+    "eg_en": "Please consider how to use the word 'objective' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "occur",
+    "ipa": "/əˈkɝː/",
+    "cn": "发生",
+    "eg_en": "Please consider how to use the word 'occur' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "obtain",
+    "ipa": "/əbˈteɪn/",
+    "cn": "获得",
+    "eg_en": "Please consider how to use the word 'obtain' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "obvious",
+    "ipa": "/ˈɑːb.vi.əs/",
+    "cn": "明显的",
+    "eg_en": "Please consider how to use the word 'obvious' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "ongoing",
+    "ipa": "/ˈɑːnˌɡoʊ.ɪŋ/",
+    "cn": "持续的",
+    "eg_en": "Please consider how to use the word 'ongoing' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "participate",
+    "ipa": "/pɑːrˈtɪs.ə.peɪt/",
+    "cn": "参与",
+    "eg_en": "Please consider how to use the word 'participate' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "perceive",
+    "ipa": "/pɚˈsiːv/",
+    "cn": "察觉；理解",
+    "eg_en": "Please consider how to use the word 'perceive' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "policy",
+    "ipa": "/ˈpɑː.lə.si/",
+    "cn": "政策",
+    "eg_en": "Please consider how to use the word 'policy' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "potential",
+    "ipa": "/pəˈten.ʃəl/",
+    "cn": "潜力；潜在的",
+    "eg_en": "Please consider how to use the word 'potential' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "principle",
+    "ipa": "/ˈprɪn.sə.pəl/",
+    "cn": "原则",
+    "eg_en": "Please consider how to use the word 'principle' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "process",
+    "ipa": "/ˈprɑː.ses/",
+    "cn": "过程；处理",
+    "eg_en": "Please consider how to use the word 'process' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "proportion",
+    "ipa": "/prəˈpɔːr.ʃən/",
+    "cn": "比例",
+    "eg_en": "Please consider how to use the word 'proportion' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "react",
+    "ipa": "/riˈækt/",
+    "cn": "反应",
+    "eg_en": "Please consider how to use the word 'react' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "relevant",
+    "ipa": "/ˈrel.ə.vənt/",
+    "cn": "相关的",
+    "eg_en": "Please consider how to use the word 'relevant' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "rely",
+    "ipa": "/rɪˈlaɪ/",
+    "cn": "依赖",
+    "eg_en": "Please consider how to use the word 'rely' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "require",
+    "ipa": "/rɪˈkwaɪr/",
+    "cn": "需要；要求",
+    "eg_en": "Please consider how to use the word 'require' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  },
+  {
+    "en": "resource",
+    "ipa": "/rɪˈsɔːrs/",
+    "cn": "资源",
+    "eg_en": "Please consider how to use the word 'resource' in a sentence.",
+    "eg_cn": "请思考如何在句子中正确使用该词。"
+  }
+]
